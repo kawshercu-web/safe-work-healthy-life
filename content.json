@@ -1,0 +1,16 @@
+{
+  "courses": [
+    {"titleBn":"কর্মক্ষেত্রে ঝুঁকি শনাক্তকরণ","titleEn":"Workplace Hazard Identification","descBn":"ঝুঁকি দেখুন, মূল্যায়ন করুন, সঠিক নিয়ন্ত্রণ বেছে নিন।","descEn":"Spot hazards, assess risk and choose the right controls.","levelBn":"প্রাথমিক স্তর","levelEn":"Beginner","lessons":6,"url":"https://www.youtube.com/@SafeWorkHealthyLife/videos","theme":"visual-1","symbol":"⌖","captionBn":"দেখুন · বুঝুন · নিয়ন্ত্রণ করুন","captionEn":"Spot · Understand · Control"},
+    {"titleBn":"Personal Protective Equipment","titleEn":"Personal Protective Equipment","descBn":"কাজ অনুযায়ী PPE নির্বাচন, পরীক্ষা ও ব্যবহার।","descEn":"Choose, inspect and use PPE for the task.","levelBn":"প্রাথমিক স্তর","levelEn":"Beginner","lessons":5,"url":"https://www.youtube.com/@SafeWorkHealthyLife/videos","theme":"visual-2","symbol":"⬡","captionBn":"সঠিক সুরক্ষা, সঠিক ব্যবহার","captionEn":"The right protection, used right"},
+    {"titleBn":"অগ্নি ও জরুরি প্রস্তুতি","titleEn":"Fire & Emergency Preparedness","descBn":"সতর্কতা, নিরাপদ নির্গমন ও জরুরি প্রতিক্রিয়া।","descEn":"Prepare for alarms, safe evacuation and emergency response.","levelBn":"প্রাথমিক স্তর","levelEn":"Beginner","lessons":4,"url":"https://www.youtube.com/@SafeWorkHealthyLife/videos","theme":"visual-3","symbol":"＋","captionBn":"জরুরি মুহূর্তে প্রস্তুত থাকুন","captionEn":"Be ready for emergencies"}
+  ],
+  "videos": [
+    {"titleBn":"কেন Health & Safety ম্যানেজ করবেন? ৩টি বড় কারণ","titleEn":"Why Manage Health & Safety? 3 Key Reasons","videoId":"8BHpwPtX3mI","categoryBn":"স্বাস্থ্য ও নিরাপত্তা","categoryEn":"Health & Safety","duration":"4:05"},
+    {"titleBn":"Why Safety Matters | Work Safe, Go Home Safe","titleEn":"Why Safety Matters | Work Safe, Go Home Safe","videoId":"p-1imFgLQ9I","categoryBn":"নিরাপত্তা সংস্কৃতি","categoryEn":"Safety Culture","duration":"0:31"},
+    {"titleBn":"আপনার পরিবার আপনার অপেক্ষায় | Your Family Needs You","titleEn":"Your Family Needs You | The Human Cost of Work Accidents","videoId":"H91OhlUTnEI","categoryBn":"নিরাপদে বাড়ি ফেরা","categoryEn":"Getting Home Safely","duration":"1:31"},
+    {"titleBn":"ক্রেন ও লিফটিং সেফটি সম্পূর্ণ গাইড","titleEn":"Crane & Lifting Operation Safety: Hazards, Controls, Rigging","videoId":"k1yeEjkZEXI","categoryBn":"ক্রেন ও লিফটিং","categoryEn":"Crane & Lifting","duration":"12:08"},
+    {"titleBn":"Crane Safety Operation","titleEn":"Crane Safety Operation","videoId":"G1N85DyjmpQ","categoryBn":"ক্রেন নিরাপত্তা","categoryEn":"Crane Safety","duration":"7:17"},
+    {"titleBn":"স্ক্যাফোল্ডিং সেফটি সম্পূর্ণ গাইড","titleEn":"Scaffolding Safety: Components, Inspection & Fall Protection","videoId":"Fr4-d-UaLUU","categoryBn":"উচ্চতায় কাজ","categoryEn":"Working at Height","duration":"15:00"}
+  ]
+}
+
