@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="bn">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#12352f"><title>Admin · Safe Work Healthy Life</title><link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="admin.css"></head>
+<body><header class="admin-header"><a href="index.html" class="brand"><img src="assets/logo.svg" alt=""><span><b>SAFE WORK</b><small>HEALTHY LIFE</small></span></a><div class="header-right"><span class="local-tag">LOCAL CONTENT MANAGER</span><a href="index.html">← সাইটে ফিরুন</a></div></header>
+<main><section class="welcome"><div><span class="kicker">ADMIN PANEL / CONTENT</span><h1>কনটেন্ট পরিচালনা</h1><p>কোর্স মডিউল ও YouTube ভিডিওর তথ্য এখানে সম্পাদনা করুন।</p></div><button id="export" class="primary">JSON ডাউনলোড করুন ↓</button></section>
+<div class="notice"><b>প্রকাশনা সম্পর্কে:</b> এই প্যানেলের পরিবর্তন আপনার এই ব্রাউজারে সেভ হয়। সব দর্শকের সাইটে পরিবর্তন প্রকাশ করতে <strong>JSON ডাউনলোড</strong> করুন, GitHub repository-তে `content.json`-এর বদলে সেটি আপলোড করুন, তারপর প্রকাশ সম্পন্ন হওয়া পর্যন্ত অপেক্ষা করুন। এটি কোনো সুরক্ষিত সার্ভার অ্যাডমিন নয়—প্রকাশিত সাইটে লগইন, পেমেন্ট বা ডেটাবেস নেই।</div>
+<div class="tabs"><button class="tab active" data-tab="courses">কোর্স <span id="course-count">0</span></button><button class="tab" data-tab="videos">ভিডিও <span id="video-count">0</span></button></div>
+<section class="toolbar"><div><h2 id="list-title">কোর্স মডিউল</h2><p id="list-subtitle">নাম, বর্ণনা এবং কোর্সের লিংক আপডেট করুন।</p></div><button id="add-item" class="secondary">＋ নতুন কোর্স</button></section>
+<div id="item-list" class="item-list"></div>
+<footer><span id="save-status">এই ডিভাইসে কোনো পরিবর্তন সেভ হয়নি।</span><a href="https://www.youtube.com/@SafeWorkHealthyLife" target="_blank" rel="noreferrer">YouTube চ্যানেল ↗</a></footer></main>
+<script src="script.js"></script><script src="admin.js"></script></body></html>
+
