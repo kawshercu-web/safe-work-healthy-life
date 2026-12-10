@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Safe Work Healthy Life mark">
+  <rect width="64" height="64" rx="20" fill="#f06b42"/>
+  <path d="M32 8 51 15v14c0 13-8 22-19 28C21 51 13 42 13 29V15z" fill="#fff8ed"/>
+  <path d="M18 29c0-8 6-14 14-14s14 6 14 14H18Z" fill="#12352f"/>
+  <path d="M32 15v14M24 20l-3 9m19-9 3 9" stroke="#f06b42" stroke-width="3" stroke-linecap="round"/>
+  <path d="m25 37 5 5 10-11" fill="none" stroke="#168b68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
