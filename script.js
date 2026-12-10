@@ -14,7 +14,7 @@ const phrasePairs = [
  ['কোর্স','Courses'],['শেখার পথ','Learning path'],['আমাদের কথা','About'],['প্রশ্নোত্তর','FAQ'],['চ্যানেল দেখুন','Visit channel'],
  ['নিরাপদ কাজ','Safe work'],['হোক ','becomes '],['প্রতিদিনের','everyday'],['অভ্যাস।','practice.'],
  ['কর্মক্ষেত্রের স্বাস্থ্য ও নিরাপত্তা নিয়ে বাস্তব জীবনে কাজে লাগে এমন শিক্ষা—সহজ বাংলায়, ছোট ছোট মডিউলে।','Practical workplace health and safety learning in clear language, organized into short modules.'],
- ['কোর্স ঘুরে দেখুন','Explore courses'],['YouTube-এ ফ্রি ভিডিও','Free videos on YouTube'],['শেখা শুরু করুন আজই','Start learning today'],['নিজের সময়ে · নিজের গতিতে','On your schedule · At your own pace'],
+ ['কোর্স ঘুরে দেখুন','Explore courses'],['YouTube-এ ফ্রি ভিডিও','Free videos on YouTube'],['শেখা শুরু করুন আজই','Start learning today'],['শেখা শুরু করুন','Start learning'],['নিজের সময়ে · নিজের গতিতে','On your schedule · At your own pace'],
  ['ঝুঁকি চিনুন','Spot the risk'],['কাজ শুরুর আগে','Before work begins'],['সুস্থ থাকুন','Stay healthy'],['কাজ ও জীবনে','At work and in life'],['একটি নিরাপদ সিদ্ধান্ত','One safe decision'],['বদলে দিতে পারে সবকিছু।','can change everything.'],
  ['নিরাপত্তা দিয়ে শুরু','Start with safety'],['SCROLL TO EXPLORE','SCROLL TO EXPLORE'],
  ['ঝুঁকি মূল্যায়ন','Risk assessment'],['অগ্নি নিরাপত্তা','Fire safety'],['স্বাস্থ্য ও সুস্থতা','Health & wellbeing'],['জরুরি প্রস্তুতি','Emergency readiness'],['নিরাপদ কাজের সংস্কৃতি','Safety culture'],
@@ -38,6 +38,17 @@ function translatePage(next) {
   document.documentElement.lang=next;
   const toggle=document.getElementById('language-toggle'); if(toggle) toggle.textContent=toEnglish?'বাংলা':'EN';
   document.querySelectorAll('[data-i18n-pair]').forEach(el=>{const [en,bn]=el.dataset.i18nPair.split('|');el.textContent=toEnglish?en:bn;});
+  const closingHeadline=document.getElementById('closing-headline');
+  if(closingHeadline)closingHeadline.innerHTML=toEnglish?'A safer workplace<br><em>starts with one choice.</em>':'নিরাপদ কাজ<br><em>একটি পছন্দ</em><br>দিয়ে শুরু।';
+  document.title=toEnglish?'Safe Work Healthy Life — Safe work, healthy life':'Safe Work Healthy Life — নিরাপদ কাজ, সুস্থ জীবন';
+  const description=document.querySelector('meta[name="description"]');
+  if(description)description.content=toEnglish?'Practical workplace health and safety learning in Bengali and English.':'কর্মক্ষেত্রের নিরাপত্তা ও সুস্থতা নিয়ে বাংলায় ব্যবহারিক শেখা।';
+  const brand=document.querySelector('.site-header .brand');
+  if(brand)brand.setAttribute('aria-label',toEnglish?'Safe Work Healthy Life home':'Safe Work Healthy Life হোম');
+  if(nav)nav.setAttribute('aria-label',toEnglish?'Main navigation':'মূল নেভিগেশন');
+  if(menuButton)menuButton.setAttribute('aria-label',toEnglish?'Open menu':'মেনু খুলুন');
+  const languageToggle=document.getElementById('language-toggle');
+  if(languageToggle)languageToggle.setAttribute('aria-label',toEnglish?'Switch to Bengali':'Switch to English');
   language=next; localStorage.setItem('swhl-language',next); renderContent();
 }
 
